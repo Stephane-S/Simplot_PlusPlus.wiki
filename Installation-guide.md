@@ -1,4 +1,3 @@
-# Installation guide
 SimPlot++ is available as an executable on Windows and as a python script for Windows, MacOS and Linux/Unix
 
 ## Executable
