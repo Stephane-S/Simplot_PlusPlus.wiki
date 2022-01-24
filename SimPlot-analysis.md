@@ -1,4 +1,3 @@
-# SimPlot analysis
 ## Methodology
 A SimPlot analysis employs a window of a specified size and step to slide over the Multiple Sequences Alignment (MSA). Every subsequence covered by the window is extracted and a distance matrix based on a specified model is generated. These distance matrices are then used to plot the similarity of every sequence in the MSA against a specific sequence chosen by the user. The variations in similarity between the reference and the other sequences can help detect potential recombination events.
 
