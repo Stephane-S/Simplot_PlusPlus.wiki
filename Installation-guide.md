@@ -18,5 +18,5 @@ Assuming Python 3.8 or higher is installed on the machine, the script should run
 3. Install the required libraries using `pip install -r requirements.txt`.
 4. Launch SimPlot++ using `python3 main.py`.
 
-# Linux/UNIX and Mac OS version
+# Linux/UNIX and Mac OS versions
 
