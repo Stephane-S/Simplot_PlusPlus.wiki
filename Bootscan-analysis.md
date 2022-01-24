@@ -13,7 +13,7 @@ Bootscanning is a pipeline consisting of 4 steps, all done over a sliding window
 - Plots can be viewed in a pop-up window (with the toolbar)
 
 ## Settings
-**Bootstrap**: Amounts of replications to generate for each dataset (window) 
+**Bootstrap**: Amounts of replications to generate for each dataset (window)
 
 **Tree model**: Neighbor-Joining or UPGMA
 
@@ -22,3 +22,6 @@ Bootscanning is a pipeline consisting of 4 steps, all done over a sliding window
 **Step**: Determines how much the window will slide very iteration (with overlap)
 
 **Distance Model**: 43 DNA models available
+
+**Multiprocessing**: Allows multiple windows to be analyzed simultaneously. Recommended for big data sets.
+
