@@ -7,7 +7,7 @@ A `requirements.txt` file containing all required libraries is available in the 
 
 Assuming Python 3.8 or higher is installed on the machine, the script should be functioning well if the libraries are installed.
 
-<u>Here is an example of how to run the script in Windows that should work (easily adaptable to Linux/Mac):</u>
+<u>Here is an example of how to run the script in Windows that should work (easily adaptable to Linux/MacOS):</u>
 1. Go to the folder containing `main.py` after downloading the source code.
 1. create a new virtual environment (venv) in your Windows PowerShell with `python3 -m venv SimPlot++_venv `
 2. Still in the PowerShell, enter the new venv with `SimPlot++_env/Scripts/Activate.ps1`
