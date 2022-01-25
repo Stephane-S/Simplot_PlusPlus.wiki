@@ -8,4 +8,5 @@ Additional information on these tests can be found [here](https://www.researchga
 
 Additionally, a new proportion test has been designed as a complement to the traditional SimPlot analysis in order to identify the most likely mosaic regions in the grouped sequences. It is an indirect test based on the proportion of genetic distances extracted from the SimPlot distance matrices. The score is an indicator of the signal strength but should not be taken as a recombination signal. It's purpose is to help guide the user and highlight the most promising leads.
 
-
+### Example Output
+![recombination](https://github.com/Stephane-S/Simplot_PlusPlus/blob/master/Docs/images/recomb_gif.gif)
