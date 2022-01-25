@@ -19,6 +19,10 @@ A SimPlot analysis employs a window of a specified size and step to slide over t
 
 **Distance Model**: 43 DNA models and 20 protein models available
 
+### Simplot analysis example
+
+![Simplot analysis](https://github.com/Stephane-S/Simplot_PlusPlus/blob/master/Docs/images/simplot_gif.gif)
+
 # Quality control tool
 A new feature of SimPlot++ is the quality control feature for the Simplot analysis where the user can view gap-related data (such as the regions where the amount of gaps in the consensus sequence was higher than the gap threshold permitted). 
 
