@@ -4,7 +4,7 @@ SimPlot++ is available as an executable on Windows and as a python script for Wi
 # Windows version
 SimPlot++ for Windows is available either as an executable file or as a Python script.
 ## Executable
-The Windows installer can be found in the [release](https://github.com/Stephane-S/Simplot_PlusPlus/releases/tag/v1.0). Click on the `SimPlot++-1.0-win64.msi` file to download it.
+The Windows installer can be found in the [release](https://github.com/Stephane-S/Simplot_PlusPlus/releases). Click on the most recent `SimPlot++-x.x-win64.msi` file to download it.
 
 ## Python script
 A `requirements.txt` file containing all required libraries is available in the GitHub repository.
