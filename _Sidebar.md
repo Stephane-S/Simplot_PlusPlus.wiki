@@ -18,6 +18,7 @@
 
 * [User preferences](https://github.com/Stephane-S/Simplot_PlusPlus/wiki/User-Preference)
 
-Plots toolbar guide
+* [plot toolbar guide](https://github.com/Stephane-S/Simplot_PlusPlus/wiki/Plots-toolbar-guide)
+
 
 
