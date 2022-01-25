@@ -16,7 +16,7 @@
 
 **Misc**
 
-User preferences
+* [User preferences](https://github.com/Stephane-S/Simplot_PlusPlus/wiki/User-Preference)
 
 Plots toolbar guide
 
