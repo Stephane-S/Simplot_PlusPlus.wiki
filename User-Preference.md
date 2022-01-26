@@ -2,9 +2,9 @@ The User preference page is accessible from the Group page in SimPlot++.
 
 There are 6 main options accessible to the user:
 
-1. **Show ambiguous character warnings**: Whenever a data file is loaded into SimPlot++, the sequences contained in this file are parsed to insure compatibility with SimPlot++'s features. Some characters (like the nucleic acid codes representing multiple nucleotides) could cause errors and are replaced by gaps ("-") internally. SimPlot++ will inform the user of these modifications through a popup dialog box. These alerts can be silenced thanks to this option.
+1. **Show ambiguous character warnings**: Whenever a data file is loaded into SimPlot++, the sequences contained in this file are parsed to insure compatibility with SimPlot++'s features. Some characters (like the nucleic acid codes representing multiple nucleotides) could cause errors and are replaced by gaps ("-"). SimPlot++ will inform the user about these modifications through a popup dialog box. These alerts can be silenced thanks to this option.
 
-2. **Automatically save SimPlot++ quality report**: Whenever a SimPlot analysis is performed, an HTML file containing the quality report will be saved at the original file's location.
+2. **Automatically save SimPlot++ distance calculability report**: Whenever a SimPlot analysis is performed, an HTML file containing the distance calculability report will be saved at the original file's location.
 
 3. **Normalize SimPlot results**: Some combinations of datasets and distance models may lead to negative similarity scores. When this option is checked, the SimPlot analyses will be normalized between values of 1 and 0.
 
