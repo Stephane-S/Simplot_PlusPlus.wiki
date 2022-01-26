@@ -10,4 +10,7 @@ SimPlot++ offers the following features:
 - Create and analyze sequence similarity networks
 - Run Phi, NSS and χ2 statistical tests to detect recombination
 
+
+Reference: Samson, S., Lord, É., & Makarenkov, V. (2021). SimPlot++: a Python application for representing sequence similarity and detecting recombination. arXiv preprint arXiv:2112.09755. [Link](https://arxiv.org/abs/2112.09755)
+
    
