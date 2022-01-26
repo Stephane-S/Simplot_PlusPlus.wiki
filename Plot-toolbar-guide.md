@@ -1,6 +1,6 @@
-Simplot and Bootscan plots offer a variety of tools to customize the generated plots. These tools come from the [matplotlib](https://matplotlib.org/) library.
+Simplot and Bootscan plots offer a variety of tools to customize the generated plots. These tools come from the [MatPlotlib](https://matplotlib.org/) library.
 
-Here is a non-exhaustive list of the availbale tools:
+Here is a non-exhaustive list of the tools available in SimPlot++:
 - Edit the axes, curves, group labels and image parameters
 - Pan and zoom features
 - Modify the layout margins
