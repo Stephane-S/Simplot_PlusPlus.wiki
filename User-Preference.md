@@ -10,7 +10,7 @@ There are 6 main options accessible to the user:
 
 4. **Multiprocessing**: The number of cores to use when selecting the multiprocessing feature of Simplot and BootScan analyses. The number of cores may vary between 1 and the total number of cores - 1. 
 
-5. **Consensus threshold**: When a group contains more than a single sequence, a consensus sequence is generated. If the percentage of the most common nucleotide/residue type is greater then the passed threshold, then it will be added, otherwise an ambiguous character will be added. The consensus sequences used for most analyses in SimPlot++ can be downloaded and viewed by the user to insure it represents their need. If a more sophisticated consensus algorithm is required, we suggest these consensus sequences be generated outside SimPlot++ and to assign a single one of these consensus sequences to each group. 
+5. **Consensus threshold**: When a group contains more than a single sequence, a consensus sequence is generated. If the percentage of the most common nucleotide/amino acid type is greater then the selected threshold, then it will be added to the consensus sequence, otherwise an ambiguous character ("-") will be added to it. The consensus sequences used for most analyses in SimPlot++ can be downloaded and viewed by the user to insure it represents their need. If a more sophisticated consensus algorithm is required, we suggest these consensus sequences be generated outside SimPlot++ and to assign a single one of these consensus sequences to each group. 
 
 6. **Gridlines**: This option tells SimPlot++ whether to include X and y gridlines in the generated plots for Bootscan and SimPlot.
 
