@@ -12,6 +12,6 @@ There are 6 main options accessible to the user:
 
 5. **Consensus threshold**: When a group contains more than a single sequence, a consensus sequence is generated. If the percentage of the most common nucleotide/amino acid type is greater then the selected threshold, then it will be added to the consensus sequence, otherwise an ambiguous character ("-") will be added to it. The consensus sequences used for most analyses in SimPlot++ can be downloaded and viewed by the user. If a more sophisticated consensus algorithm is required, we suggest using a different program in order to generate the consensus sequences. 
 
-6. **Gridlines**: This option tells SimPlot++ whether to include X and y gridlines in the generated plots for Bootscan and SimPlot.
+6. **Gridlines**: This option allows SimPlot++ to include X and/or Y gridlines in the generated plots for Bootscan and SimPlot analyses.
 
 ![User preferences](https://github.com/Stephane-S/Simplot_PlusPlus/blob/master/Docs/images/User_preferences.png)
