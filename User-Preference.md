@@ -6,7 +6,7 @@ There are 6 main options accessible to the user:
 
 2. **Automatically save SimPlot++ distance calculability report**: Whenever a SimPlot analysis is performed, an HTML file containing the distance calculability report will be saved at the original file's location.
 
-3. **Normalize SimPlot results**: Some combinations of datasets and distance models may lead to negative similarity scores. When this option is checked, the SimPlot analyses will be normalized between values of 1 and 0.
+3. **Normalize SimPlot results**: Some combinations of datasets and distance models may lead to negative similarity scores. When this option is checked, the SimPlot results will be normalized between 0 and 1.
 
 4. **Multiprocessing**: The number of cores to use when using the multiprocessing features of Simplot and BootScan analyses. The amount of cores is restricted between 1 and the total number of cores available minus 1. 
 
