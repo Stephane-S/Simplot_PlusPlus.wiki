@@ -4,7 +4,7 @@ Here is a non-exhaustive list of the tools available in SimPlot++:
 - Edit the axes, curves, group labels and image parameters
 - Pan and zoom features
 - Modify the layout margins
-- Reset to the original plot
+- Reset the graph to it's original appearance
 - Rotate between different views
 - Save the figure in your format of choice (including .png, .jpg, .pdf and .svg)
 
