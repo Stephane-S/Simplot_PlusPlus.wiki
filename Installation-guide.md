@@ -1,10 +1,9 @@
-SimPlot++ is available as an executable on Windows and as a python script for Windows, Mac OS and Linux/Unix
-
+SimPlot++ for Windows is available either as an [executable file](https://github.com/Stephane-S/Simplot_PlusPlus/releases) or as a Python script.
 
 # Windows version
 SimPlot++ for Windows is available either as an executable file or as a Python script.
 ## Executable
-The Windows installer can be found in the [release](https://github.com/Stephane-S/Simplot_PlusPlus/releases). Click on the most recent `SimPlot++-x.x-win64.msi` file to download it.
+The Windows installer can be found at the [release](https://github.com/Stephane-S/Simplot_PlusPlus/releases). Click on the `SimPlot++-x.x-win64.msi` file to download it.
 
 ## Python script
 A `requirements.txt` file containing all required libraries is available in the GitHub repository.
@@ -26,7 +25,7 @@ A `requirements.txt` file containing all required libraries is available in the 
 
 Assuming Python 3.8 or higher is installed on the machine, the script should run well with the libraries installed.
 
-<u>Here is an example of how to run the script in Windows:</u>
+<u>Here is an example of how to run the script in Linux/UNIX and Mac OS:</u>
 1. After downloading the source code, go to the folder containing `main.py`.
 2. If you do not have `virtualenv` installed, run `python3 -m pip install --user virtualenv`
 3. Create a new virtual environment (venv) in your terminal using `python3 -m venv SimPlot++_env`.
