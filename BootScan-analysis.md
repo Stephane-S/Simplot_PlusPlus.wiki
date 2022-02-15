@@ -25,6 +25,6 @@ Bootscanning is a pipeline consisting of 4 main steps, all done using a sliding 
 
 **Multiprocessing**: Allows multiple windows to be analyzed simultaneously (recommended for large datasets)
 
-### Bootscan analysis example
+### BootScan analysis example
 
 ![Bootscan gif](https://github.com/Stephane-S/Simplot_PlusPlus/blob/master/Docs/images/bootscan_gif.gif)
