@@ -1,0 +1,4 @@
+The FindSites scan is used for locating possible regions of recombination by identifying informative sites. The first step of the analysis is to select a sequence assumed to be originated from a recombination event as well as two sequences of interest (one from each of the two possible parental evolutionary lines), and a fourth sequence as an outgroup. Informative sites will be identified as those where, at the same position, two of the sequences share the same nucleotide, and the other two sequences share another (different) nucleotide.
+
+### FindSites example
+![Findsite](https://github.com/Stephane-S/Simplot_PlusPlus/blob/master/Docs/images/findsite.gif)
