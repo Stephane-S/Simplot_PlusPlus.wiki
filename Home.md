@@ -13,3 +13,5 @@ SimPlot++ offers the following features:
 - Provide distance calculability diagnostics
 
 **Reference:** [Samson, S., Lord, É., & Makarenkov, V. (2022). SimPlot++: a Python application for representing sequence similarity and detecting recombination. arXiv preprint arXiv:2112.09755.](https://arxiv.org/abs/2112.09755)
+
+Please email us at : <samson.stephane.3@courrier.uqam.ca> or <makarenkov.vladimir@uqam.ca> for any question or feedback.
